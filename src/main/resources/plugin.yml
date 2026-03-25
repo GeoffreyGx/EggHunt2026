@@ -1,0 +1,15 @@
+name: EggHunt2026
+version: '0.1.0'
+main: com.geoffreygx.eggHunt2026.EggHunt2026
+api-version: '1.21'
+commands:
+  egg:
+    description: Main egg hunt command
+    usage: /egg <subcommand>
+permissions:
+  egghunt.admin:
+    description: Full access to the EggHunt plugin
+    default: op
+  egghunt.place:
+    description: Allows placing and removing eggs
+    default: op
